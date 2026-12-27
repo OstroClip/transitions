@@ -1,0 +1,339 @@
+{
+  "product": "editor",
+  "format": "ostroext/v2",
+  "id": "com.ostro.builtin.transitions",
+  "slug": "com.ostro.builtin.transitions",
+  "type": "transitions",
+  "kind": "transition",
+  "name": "WGSL Smooth Transitions (24 Shaders)",
+  "version": "2.0.0",
+  "category": "transitions",
+  "summary": "24 cross-platform GPU transitions including Dissolve, Luma Wipe, Cross Zoom, Cube 3D, and RGB Glitch.",
+  "author": "Ostro Official",
+  "publisherId": "pub.ostro.official",
+  "publisherTier": "Tier 1 · WGSL Transitions",
+  "license": "MIT",
+  "minEditorVersion": "2.0.0",
+  "supportedPlatforms": [
+    "macos",
+    "windows",
+    "linux"
+  ],
+  "permissions": [
+    "render:pass",
+    "gpu:shader",
+    "ui:slot",
+    "timeline:write"
+  ],
+  "keywords": [
+    "ostroclip",
+    "transitions",
+    "transition"
+  ],
+  "repoUrl": "https://github.com/OstroClip/extensions/tree/main/extensions/transitions/com.ostro.builtin.transitions",
+  "repositoryDirectory": "extensions/transitions/com.ostro.builtin.transitions",
+  "files": [
+    "manifest.json",
+    "README.md",
+    "ostroext.json",
+    "shaders/main.wgsl"
+  ],
+  "payload": {
+    "format": "ostroext/v2",
+    "id": "com.ostro.builtin.transitions",
+    "slug": "com.ostro.builtin.transitions",
+    "name": "WGSL Smooth Transitions (24 Shaders)",
+    "kind": "transition",
+    "category": "transitions",
+    "version": "2.0.0",
+    "minEditorVersion": "2.0.0",
+    "tier": "Tier 1 · WGSL Transitions",
+    "publisher": "Ostro Official",
+    "publisherId": "pub.ostro.official",
+    "description": "24 cross-platform GPU transitions including Dissolve, Luma Wipe, Cross Zoom, Cube 3D, and RGB Glitch.",
+    "supportedPlatforms": [
+      "macos",
+      "windows",
+      "linux"
+    ],
+    "permissions": [
+      "render:pass",
+      "gpu:shader",
+      "ui:slot",
+      "timeline:write"
+    ],
+    "panel": "transitions",
+    "wgslSource": "@vertex fn vs_main(@builtin(vertex_index) vi: u32) -> @builtin(position) vec4<f32> {\n  var pos = array<vec2<f32>, 3>(vec2<f32>(-1.0, -1.0), vec2<f32>(3.0, -1.0), vec2<f32>(-1.0, 3.0));\n  return vec4<f32>(pos[vi], 0.0, 1.0);\n}\n@fragment fn fs_main(@builtin(position) frag: vec4<f32>) -> @location(0) vec4<f32> {\n  let uv = frag.xy / vec2<f32>(1920.0, 1080.0);\n  return vec4<f32>(uv.xy, 0.5, 1.0);\n}",
+    "items": [
+      {
+        "id": "tr-wgsl-1",
+        "panel": "transitions",
+        "name": "Cross Dissolve",
+        "category": "Transition",
+        "kind": "effect",
+        "effectKind": "transition",
+        "durationSec": 1.2,
+        "accent": "#0284c7",
+        "badge": "WGSL"
+      },
+      {
+        "id": "tr-wgsl-2",
+        "panel": "transitions",
+        "name": "Dip to Black",
+        "category": "Transition",
+        "kind": "effect",
+        "effectKind": "transition",
+        "durationSec": 1.2,
+        "accent": "#0284c7",
+        "badge": "WGSL"
+      },
+      {
+        "id": "tr-wgsl-3",
+        "panel": "transitions",
+        "name": "Dip to White",
+        "category": "Transition",
+        "kind": "effect",
+        "effectKind": "transition",
+        "durationSec": 1.2,
+        "accent": "#0284c7",
+        "badge": "WGSL"
+      },
+      {
+        "id": "tr-wgsl-4",
+        "panel": "transitions",
+        "name": "Luma Wipe",
+        "category": "Transition",
+        "kind": "effect",
+        "effectKind": "transition",
+        "durationSec": 1.2,
+        "accent": "#0284c7",
+        "badge": "WGSL"
+      },
+      {
+        "id": "tr-wgsl-5",
+        "panel": "transitions",
+        "name": "Directional Wipe",
+        "category": "Transition",
+        "kind": "effect",
+        "effectKind": "transition",
+        "durationSec": 1.2,
+        "accent": "#0284c7",
+        "badge": "WGSL"
+      },
+      {
+        "id": "tr-wgsl-6",
+        "panel": "transitions",
+        "name": "Radial Wipe",
+        "category": "Transition",
+        "kind": "effect",
+        "effectKind": "transition",
+        "durationSec": 1.2,
+        "accent": "#0284c7",
+        "badge": "WGSL"
+      },
+      {
+        "id": "tr-wgsl-7",
+        "panel": "transitions",
+        "name": "Cross Zoom",
+        "category": "Transition",
+        "kind": "effect",
+        "effectKind": "transition",
+        "durationSec": 1.2,
+        "accent": "#0284c7",
+        "badge": "WGSL"
+      },
+      {
+        "id": "tr-wgsl-8",
+        "panel": "transitions",
+        "name": "Hyper Zoom",
+        "category": "Transition",
+        "kind": "effect",
+        "effectKind": "transition",
+        "durationSec": 1.2,
+        "accent": "#0284c7",
+        "badge": "WGSL"
+      },
+      {
+        "id": "tr-wgsl-9",
+        "panel": "transitions",
+        "name": "Whip Pan",
+        "category": "Transition",
+        "kind": "effect",
+        "effectKind": "transition",
+        "durationSec": 1.2,
+        "accent": "#0284c7",
+        "badge": "WGSL"
+      },
+      {
+        "id": "tr-wgsl-10",
+        "panel": "transitions",
+        "name": "Cube 3D",
+        "category": "Transition",
+        "kind": "effect",
+        "effectKind": "transition",
+        "durationSec": 1.2,
+        "accent": "#0284c7",
+        "badge": "WGSL"
+      },
+      {
+        "id": "tr-wgsl-11",
+        "panel": "transitions",
+        "name": "Page Peel",
+        "category": "Transition",
+        "kind": "effect",
+        "effectKind": "transition",
+        "durationSec": 1.2,
+        "accent": "#0284c7",
+        "badge": "WGSL"
+      },
+      {
+        "id": "tr-wgsl-12",
+        "panel": "transitions",
+        "name": "RGB Glitch",
+        "category": "Transition",
+        "kind": "effect",
+        "effectKind": "transition",
+        "durationSec": 1.2,
+        "accent": "#0284c7",
+        "badge": "WGSL"
+      },
+      {
+        "id": "tr-wgsl-13",
+        "panel": "transitions",
+        "name": "Film Burn",
+        "category": "Transition",
+        "kind": "effect",
+        "effectKind": "transition",
+        "durationSec": 1.2,
+        "accent": "#0284c7",
+        "badge": "WGSL"
+      },
+      {
+        "id": "tr-wgsl-14",
+        "panel": "transitions",
+        "name": "Light Leak",
+        "category": "Transition",
+        "kind": "effect",
+        "effectKind": "transition",
+        "durationSec": 1.2,
+        "accent": "#0284c7",
+        "badge": "WGSL"
+      },
+      {
+        "id": "tr-wgsl-15",
+        "panel": "transitions",
+        "name": "Iris Circle",
+        "category": "Transition",
+        "kind": "effect",
+        "effectKind": "transition",
+        "durationSec": 1.2,
+        "accent": "#0284c7",
+        "badge": "WGSL"
+      },
+      {
+        "id": "tr-wgsl-16",
+        "panel": "transitions",
+        "name": "Clock Sweep",
+        "category": "Transition",
+        "kind": "effect",
+        "effectKind": "transition",
+        "durationSec": 1.2,
+        "accent": "#0284c7",
+        "badge": "WGSL"
+      },
+      {
+        "id": "tr-wgsl-17",
+        "panel": "transitions",
+        "name": "Slide Left",
+        "category": "Transition",
+        "kind": "effect",
+        "effectKind": "transition",
+        "durationSec": 1.2,
+        "accent": "#0284c7",
+        "badge": "WGSL"
+      },
+      {
+        "id": "tr-wgsl-18",
+        "panel": "transitions",
+        "name": "Slide Right",
+        "category": "Transition",
+        "kind": "effect",
+        "effectKind": "transition",
+        "durationSec": 1.2,
+        "accent": "#0284c7",
+        "badge": "WGSL"
+      },
+      {
+        "id": "tr-wgsl-19",
+        "panel": "transitions",
+        "name": "Push Up",
+        "category": "Transition",
+        "kind": "effect",
+        "effectKind": "transition",
+        "durationSec": 1.2,
+        "accent": "#0284c7",
+        "badge": "WGSL"
+      },
+      {
+        "id": "tr-wgsl-20",
+        "panel": "transitions",
+        "name": "Push Down",
+        "category": "Transition",
+        "kind": "effect",
+        "effectKind": "transition",
+        "durationSec": 1.2,
+        "accent": "#0284c7",
+        "badge": "WGSL"
+      },
+      {
+        "id": "tr-wgsl-21",
+        "panel": "transitions",
+        "name": "Morph Cut",
+        "category": "Transition",
+        "kind": "effect",
+        "effectKind": "transition",
+        "durationSec": 1.2,
+        "accent": "#0284c7",
+        "badge": "WGSL"
+      },
+      {
+        "id": "tr-wgsl-22",
+        "panel": "transitions",
+        "name": "Prism Split",
+        "category": "Transition",
+        "kind": "effect",
+        "effectKind": "transition",
+        "durationSec": 1.2,
+        "accent": "#0284c7",
+        "badge": "WGSL"
+      },
+      {
+        "id": "tr-wgsl-23",
+        "panel": "transitions",
+        "name": "Pixel Dissolve",
+        "category": "Transition",
+        "kind": "effect",
+        "effectKind": "transition",
+        "durationSec": 1.2,
+        "accent": "#0284c7",
+        "badge": "WGSL"
+      },
+      {
+        "id": "tr-wgsl-24",
+        "panel": "transitions",
+        "name": "Flash Cut",
+        "category": "Transition",
+        "kind": "effect",
+        "effectKind": "transition",
+        "durationSec": 1.2,
+        "accent": "#0284c7",
+        "badge": "WGSL"
+      }
+    ],
+    "sha256": "ce9583ef74c6193933941cc95196111cc0f21aa8c97ce94cee5cb191eec341ca",
+    "signature": "xF9wt7V++7CgcMdS7Y8SoOoc3KXDAvePdKwJUo1YQga5GKD83jBAGS8kgN6gHFYNwdXZUqW237VtoeLlaRNvAg==",
+    "publicKey": "MCowBQYDK2VwAyEAIvTF8kbviflM+jiKn1GjP2NnOOQ822ZaeSkLcv089ao=",
+    "algorithm": "Ed25519+SHA-256",
+    "publishedAt": "2026-12-25T00:00:00.000Z"
+  }
+}
